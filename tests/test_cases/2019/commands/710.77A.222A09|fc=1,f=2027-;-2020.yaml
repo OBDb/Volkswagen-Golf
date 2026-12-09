@@ -1,0 +1,14 @@
+command_id: 710.77A.222A09|fc=1,f=2027-;-2020
+test_cases:
+- expected_values:
+    GOLF_BAT_I: 0
+  response: 77A07622A0900000000
+- expected_values:
+    GOLF_BAT_I: 8.444
+  response: 77A07622A09000020FC
+- expected_values:
+    GOLF_BAT_I: -14.557
+  response: 77A07622A09FFFFC723
+- expected_values:
+    GOLF_BAT_I: -7.936
+  response: 77A07622A09FFFFE100
