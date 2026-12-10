@@ -4,6 +4,9 @@ test_cases:
     GOLF_DASH_OIL_THERMAL_WEAR: 0
   response: 77E0562224B0000
 - expected_values:
+    GOLF_DASH_OIL_THERMAL_WEAR: 70
+  response: 77E0562224B0046
+- expected_values:
     GOLF_DASH_OIL_THERMAL_WEAR: 148
   response: 77E0562224B0094
 - expected_values:
