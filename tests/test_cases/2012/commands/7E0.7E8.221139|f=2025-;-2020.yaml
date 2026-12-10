@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.221139|f=2025-;-2020
 test_cases:
 - expected_values:
+    GOLF_MEAN_INJ_QUANTITY: 161.3
+  response: 7E8056211393F02
+- expected_values:
+    GOLF_MEAN_INJ_QUANTITY: 171.04
+  response: 7E80562113942D0
+- expected_values:
     GOLF_MEAN_INJ_QUANTITY: -53.61
   response: 7E805621139EB0F
 - expected_values:
