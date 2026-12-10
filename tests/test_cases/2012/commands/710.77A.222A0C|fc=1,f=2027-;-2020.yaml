@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     GOLF_BAT_SOC: 93
   response: 77A04622A0C5D
+- expected_values:
+    GOLF_BAT_SOC: 94
+  response: 77A04622A0C5E
