@@ -179,3 +179,10 @@ unsupported_commands_by_ecu:
   - 7E1.222B1C
   - 7E1.222B1D
   - 7E1.222B1E
+  "C233":
+  - C233.0104:LOAD_PCT
+  - C233.0105:ECT
+  - C233.0106:SHRTFT1
+  - C233.010C:RPM
+  - C233.010D:VSS
+  - C233.0111:TP
