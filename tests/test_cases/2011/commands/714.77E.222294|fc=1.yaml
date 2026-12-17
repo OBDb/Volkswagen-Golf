@@ -4,8 +4,8 @@ test_cases:
     GOLF_DTE: 56
   response: '77E056222940038'
 - expected_values:
-    GOLF_DTE: 397
-  response: 77E05622294018D
+    GOLF_DTE: 192
+  response: 77E0562229400C0
 - expected_values:
     GOLF_DTE: 558
   response: 77E05622294022E
