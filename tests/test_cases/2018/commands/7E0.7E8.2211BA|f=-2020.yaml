@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     GOLF_OIL_LVL: 5.922
   response: 7E8056211BA39D5
+- expected_values:
+    GOLF_OIL_LVL: 7.224
+  response: 7E8056211BA468C
