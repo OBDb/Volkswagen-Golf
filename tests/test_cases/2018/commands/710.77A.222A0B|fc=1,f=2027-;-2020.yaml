@@ -19,6 +19,9 @@ test_cases:
     GOLF_BAT_T: 22
   response: 77A04622A0B3E
 - expected_values:
+    GOLF_BAT_T: 27
+  response: 77A04622A0B43
+- expected_values:
     GOLF_BAT_T: 30
   response: 77A04622A0B46
 - expected_values:
