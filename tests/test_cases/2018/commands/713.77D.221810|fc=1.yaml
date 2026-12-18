@@ -18,8 +18,8 @@ test_cases:
 - expected_values:
     GOLF_HYD_BRAKE_BOOST_ACTIVE: 0
   response: |-
-    77D100C621810010028
-    77D21FF2600000000AA
+    77D100C621810010014
+    77D21FD6A00000000AA
 - expected_values:
     GOLF_HYD_BRAKE_BOOST_ACTIVE: 0
   response: |-

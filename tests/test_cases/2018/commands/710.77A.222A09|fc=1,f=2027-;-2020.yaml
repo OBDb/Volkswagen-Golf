@@ -10,5 +10,5 @@ test_cases:
     GOLF_BAT_I: -13.819
   response: 77A07622A09FFFFCA05
 - expected_values:
-    GOLF_BAT_I: -13.533
-  response: 77A07622A09FFFFCB23
+    GOLF_BAT_I: -9.487
+  response: 77A07622A09FFFFDAF1
