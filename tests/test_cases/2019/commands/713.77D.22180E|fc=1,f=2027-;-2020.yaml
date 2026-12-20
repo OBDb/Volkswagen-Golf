@@ -8,3 +8,7 @@ test_cases:
     GOLF_BDD_ACTIVE: 0
     GOLF_BDD_ODO: 114193
   response: 77D0762180E8001BE11
+- expected_values:
+    GOLF_BDD_ACTIVE: 0
+    GOLF_BDD_ODO: 200000
+  response: 77D0762180E8003D0EC

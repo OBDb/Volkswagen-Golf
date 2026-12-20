@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     GOLF_MEAN_INJ_QUANTITY: -125.25
   response: 7E805621139CF13
+- expected_values:
+    GOLF_MEAN_INJ_QUANTITY: -16.58
+  response: 7E805621139F986
