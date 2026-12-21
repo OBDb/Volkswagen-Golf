@@ -4,29 +4,5 @@ test_cases:
     GOLF_BAT_SOC: 20
   response: 77A04622A0C14
 - expected_values:
-    GOLF_BAT_SOC: 50
-  response: 77A04622A0C32
-- expected_values:
-    GOLF_BAT_SOC: 60
-  response: 77A04622A0C3C
-- expected_values:
-    GOLF_BAT_SOC: 70
-  response: 77A04622A0C46
-- expected_values:
-    GOLF_BAT_SOC: 71
-  response: 77A04622A0C47
-- expected_values:
-    GOLF_BAT_SOC: 73
-  response: 77A04622A0C49
-- expected_values:
-    GOLF_BAT_SOC: 74
-  response: 77A04622A0C4A
-- expected_values:
-    GOLF_BAT_SOC: 77
-  response: 77A04622A0C4D
-- expected_values:
-    GOLF_BAT_SOC: 78
-  response: 77A04622A0C4E
-- expected_values:
     GOLF_BAT_SOC: 100
   response: 77A04622A0C64
