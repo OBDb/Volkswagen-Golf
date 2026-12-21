@@ -1,6 +1,18 @@
 command_id: 710.77A.222A0C|fc=1,f=2027-;-2020
 test_cases:
 - expected_values:
+    GOLF_BAT_SOC: 20
+  response: 77A04622A0C14
+- expected_values:
+    GOLF_BAT_SOC: 50
+  response: 77A04622A0C32
+- expected_values:
+    GOLF_BAT_SOC: 60
+  response: 77A04622A0C3C
+- expected_values:
+    GOLF_BAT_SOC: 70
+  response: 77A04622A0C46
+- expected_values:
     GOLF_BAT_SOC: 73
   response: 77A04622A0C49
 - expected_values:
