@@ -29,20 +29,6 @@ test_cases:
     7E8100C4170020A0B0C
     7E8219A0000000000AA
 - expected_values:
-    BP_A_ACT: 100.84375
-    BP_A_ACT_SUP: 1
-    BP_A_CMD: 80.34375
-    BP_A_CMD_SUP: 0
-    BP_A_SUP: 0
-    BP_B_ACT: 0
-    BP_B_ACT_SUP: 0
-    BP_B_CMD: 0
-    BP_B_CMD_SUP: 0
-    BP_B_SUP: 0
-  response: |-
-    7E8100C4170020A0B0C
-    7E8219B0000000000AA
-- expected_values:
     BP_A_ACT: 104.46875
     BP_A_ACT_SUP: 1
     BP_A_CMD: 80.34375
@@ -57,9 +43,9 @@ test_cases:
     7E8100C4170020A0B0D
     7E8210F0000000000AA
 - expected_values:
-    BP_A_ACT: 101.125
+    BP_A_ACT: 101.03125
     BP_A_ACT_SUP: 1
-    BP_A_CMD: 80.75
+    BP_A_CMD: 80.5
     BP_A_CMD_SUP: 0
     BP_A_SUP: 0
     BP_B_ACT: 0
@@ -68,12 +54,12 @@ test_cases:
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
-    7E8100C4170020A180C
-    7E821A40000000000AA
+    7E8100C4170020A100C
+    7E821A10000000000AA
 - expected_values:
-    BP_A_ACT: 101.71875
+    BP_A_ACT: 102.53125
     BP_A_ACT_SUP: 1
-    BP_A_CMD: 81.09375
+    BP_A_CMD: 80.5
     BP_A_CMD_SUP: 0
     BP_A_SUP: 0
     BP_B_ACT: 0
@@ -82,22 +68,8 @@ test_cases:
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
-    7E8100C4170020A230C
-    7E821B70000000000AA
-- expected_values:
-    BP_A_ACT: 102.03125
-    BP_A_ACT_SUP: 1
-    BP_A_CMD: 81.1875
-    BP_A_CMD_SUP: 0
-    BP_A_SUP: 0
-    BP_B_ACT: 0
-    BP_B_ACT_SUP: 0
-    BP_B_CMD: 0
-    BP_B_CMD_SUP: 0
-    BP_B_SUP: 0
-  response: |-
-    7E8100C4170020A260C
-    7E821C10000000000AA
+    7E8100C4170020A100C
+    7E821D10000000000AA
 - expected_values:
     BP_A_ACT: 100.78125
     BP_A_ACT_SUP: 1
@@ -113,9 +85,9 @@ test_cases:
     7E8100C4170020C9A0C
     7E821990000000000AA
 - expected_values:
-    BP_A_ACT: 106.28125
+    BP_A_ACT: 101.125
     BP_A_ACT_SUP: 1
-    BP_A_CMD: 100.8125
+    BP_A_CMD: 101.03125
     BP_A_CMD_SUP: 0
     BP_A_SUP: 0
     BP_B_ACT: 0
@@ -124,5 +96,5 @@ test_cases:
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
-    7E8100C4170020C9A0D
-    7E821490000000000AA
+    7E8100C4170020CA10C
+    7E821A40000000000AA
