@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     GOLF_FUEL_CONS: 72.27
   response: 7E80562113F1C3B
+- expected_values:
+    GOLF_FUEL_CONS: 646.17
+  response: 7E80562113FFC69
