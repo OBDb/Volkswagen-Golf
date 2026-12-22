@@ -4,8 +4,14 @@ test_cases:
     GOLF_ACCELERATION: 0
   response: '7E8056211870000'
 - expected_values:
+    GOLF_ACCELERATION: 0.004
+  response: '7E8056211870004'
+- expected_values:
     GOLF_ACCELERATION: 0.007
   response: '7E8056211870007'
+- expected_values:
+    GOLF_ACCELERATION: 0.009
+  response: '7E8056211870009'
 - expected_values:
     GOLF_ACCELERATION: -0.006
   response: 7E805621187FFFA
