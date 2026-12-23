@@ -7,8 +7,11 @@ test_cases:
     GOLF_ODO: 65574
   response: 7E80662295A010026
 - expected_values:
-    GOLF_ODO: 151313
-  response: 7E80662295A024F11
+    GOLF_ODO: 251903
+  response: 7E80662295A03D7FF
+- expected_values:
+    GOLF_ODO: 251905
+  response: 7E80662295A03D801
 - expected_values:
     GOLF_ODO: 1048575
   response: 7E80662295A0FFFFF
