@@ -1,0 +1,21 @@
+# Synthetic ISO-TP single frames using reported codes and decoder boundaries.
+command_id: 7E1.7E9.223815|f=2016
+test_cases:
+- expected_values:
+    GOLF_DQ250_MODE: P
+  response: 7E90462381500
+- expected_values:
+    GOLF_DQ250_MODE: R
+  response: 7E90462381501
+- expected_values:
+    GOLF_DQ250_MODE: N
+  response: 7E90462381502
+- expected_values:
+    GOLF_DQ250_MODE: D
+  response: 7E90462381503
+- expected_values:
+    GOLF_DQ250_MODE: S
+  response: 7E90462381504
+- expected_values:
+    GOLF_DQ250_MODE: M
+  response: 7E90462381505

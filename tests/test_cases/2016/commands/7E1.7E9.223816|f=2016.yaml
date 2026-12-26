@@ -1,0 +1,12 @@
+# Synthetic ISO-TP single frames using reported codes and decoder boundaries.
+command_id: 7E1.7E9.223816|f=2016
+test_cases:
+- expected_values:
+    GOLF_DQ250_GEAR: DISENGAGED
+  response: 7E90462381600
+- expected_values:
+    GOLF_DQ250_GEAR: FIRST
+  response: 7E90462381602
+- expected_values:
+    GOLF_DQ250_GEAR: REVERSE
+  response: 7E9046238160C

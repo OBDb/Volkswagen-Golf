@@ -2,7 +2,8 @@
   "ecu": [
     { "hdr": "710", "type": "gateway" },
     { "hdr": "714", "type": "cluster" },
-    { "hdr": "7E0", "type": "engine" }
+    { "hdr": "7E0", "type": "engine" },
+    { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
 { "hdr": "70E", "rax": "778", "fcm1": true, "cmd": {"22": "1945"}, "freq": 2, "filter": { "to": 2020, "from": 2027 }, "dbgfilter": { "to": 2011, "years": [2013, 2014] },
@@ -130,6 +131,10 @@
   "signals": [
     {"id": "GOLF_DASH_OIL_THERMAL_WEAR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Oil thermal wear"}
   ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "224D"}, "freq": 120, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "GOLF_CLUSTER_LIGHT_RAW", "path": "Lights", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cluster light sensor code"}
+  ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "2294"}, "freq": 30, "dbgfilter": { "to": 2009, "from": 2013 },
   "signals": [
     {"id": "GOLF_DTE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance to empty", "suggestedMetric": "fuelRange"}
@@ -137,6 +142,10 @@
 { "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "2299"}, "freq": 30, "dbgfilter": { "to": 2008, "from": 2013 },
   "signals": [
     {"id": "GOLF_DASH_AVG_FUEL_CONS", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Average fuel consumption"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22D1"}, "freq": 120, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "GOLF_CLUSTER_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Cluster engine speed"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "2603"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2013, 2014], "from": 2027 },
   "signals": [
@@ -286,6 +295,27 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "295A"}, "freq": 30, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013 },
   "signals": [
     {"id": "GOLF_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3815"}, "freq": 120, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "GOLF_DQ250_MODE", "path": "Transmission", "name": "DQ250 reported mode", "fmt": {"len": 8, "map": {
+          "0": { "description": "P", "value": "P" },
+          "1": { "description": "R", "value": "R" },
+          "2": { "description": "N", "value": "N" },
+          "3": { "description": "D", "value": "D" },
+          "4": { "description": "S", "value": "S" },
+          "5": { "description": "M", "value": "M" }
+        }}
+    }
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3816"}, "freq": 120, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "GOLF_DQ250_GEAR", "path": "Transmission", "name": "DQ250 engaged gear", "fmt": {"len": 8, "map": {
+          "0":  { "description": "DISENGAGED", "value": "DISENGAGED" },
+          "2":  { "description": "FIRST",      "value": "FIRST" },
+          "12": { "description": "REVERSE",    "value": "REVERSE" }
+        }}
+    }
   ]}
 ]
 }

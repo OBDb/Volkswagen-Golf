@@ -1,0 +1,9 @@
+# Synthetic ISO-TP single frames using reported codes and decoder boundaries.
+command_id: 714.77E.2222D1|fc=1,f=2016
+test_cases:
+- expected_values:
+    GOLF_CLUSTER_RPM: 2022
+  response: 77E056222D11F98
+- expected_values:
+    GOLF_CLUSTER_RPM: 1000.25
+  response: 77E056222D10FA1
