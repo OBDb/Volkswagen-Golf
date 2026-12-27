@@ -1,0 +1,32 @@
+command_id: 714.77E.2222D1|fc=1,f=2012-2020
+test_cases:
+- expected_values:
+    GOLF_DASH_RPM: 579
+  response: 77E056222D1090C
+- expected_values:
+    GOLF_DASH_RPM: 801
+  response: 77E056222D10C84
+- expected_values:
+    GOLF_DASH_RPM: 1299
+  response: 77E056222D1144C
+- expected_values:
+    GOLF_DASH_RPM: 1695
+  response: 77E056222D11A7C
+- expected_values:
+    GOLF_DASH_RPM: 2391
+  response: 77E056222D1255C
+- expected_values:
+    GOLF_DASH_RPM: 2415
+  response: 77E056222D125BC
+- expected_values:
+    GOLF_DASH_RPM: 2439
+  response: 77E056222D1261C
+- expected_values:
+    GOLF_DASH_RPM: 2598
+  response: 77E056222D12898
+- expected_values:
+    GOLF_DASH_RPM: 2634
+  response: 77E056222D12928
+- expected_values:
+    GOLF_DASH_RPM: 3528
+  response: 77E056222D13720
