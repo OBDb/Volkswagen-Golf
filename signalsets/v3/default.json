@@ -131,9 +131,9 @@
   "signals": [
     {"id": "GOLF_DASH_OIL_THERMAL_WEAR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Oil thermal wear"}
   ]},
-{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "224D"}, "freq": 120, "filter": { "years": [2016] },
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "224D"}, "freq": 5, "filter": { "from": 2012, "to": 2020 },
   "signals": [
-    {"id": "GOLF_CLUSTER_LIGHT_RAW", "path": "Lights", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cluster light sensor code"}
+    {"id": "GOLF_DASH_LIGHT_RAW", "path": "Lights", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Light sensor code, instrument cluster"}
   ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "2294"}, "freq": 30, "dbgfilter": { "to": 2009, "from": 2013 },
   "signals": [
@@ -143,9 +143,9 @@
   "signals": [
     {"id": "GOLF_DASH_AVG_FUEL_CONS", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Average fuel consumption"}
   ]},
-{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22D1"}, "freq": 120, "filter": { "years": [2016] },
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22D1"}, "freq": 0.25, "filter": { "from": 2012, "to": 2020 },
   "signals": [
-    {"id": "GOLF_CLUSTER_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Cluster engine speed"}
+    {"id": "GOLF_DASH_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Engine speed, instrument cluster", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "2603"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2013, 2014], "from": 2027 },
   "signals": [
@@ -296,24 +296,31 @@
   "signals": [
     {"id": "GOLF_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3815"}, "freq": 120, "filter": { "years": [2016] },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3815"}, "freq": 0.25, "filter": { "from": 2012, "to": 2020 },
   "signals": [
-    {"id": "GOLF_DQ250_MODE", "path": "Transmission", "name": "DQ250 reported mode", "fmt": {"len": 8, "map": {
-          "0": { "description": "P", "value": "P" },
-          "1": { "description": "R", "value": "R" },
-          "2": { "description": "N", "value": "N" },
-          "3": { "description": "D", "value": "D" },
-          "4": { "description": "S", "value": "S" },
-          "5": { "description": "M", "value": "M" }
+    {"id": "GOLF_GEAR_MODE", "path": "Transmission", "name": "Shift mode", "suggestedMetric": "gearSelector", "fmt": {"len": 8, "map": {
+          "0": { "description": "Park",    "value": "PARK" },
+          "1": { "description": "Reverse", "value": "REVERSE" },
+          "2": { "description": "Neutral", "value": "NEUTRAL" },
+          "3": { "description": "Drive",   "value": "DRIVE" },
+          "4": { "description": "Sport",   "value": "SPORT" },
+          "5": { "description": "Manual",  "value": "MANUAL" }
         }}
     }
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3816"}, "freq": 120, "filter": { "years": [2016] },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3816"}, "freq": 0.25, "filter": { "from": 2012, "to": 2020 },
   "signals": [
-    {"id": "GOLF_DQ250_GEAR", "path": "Transmission", "name": "DQ250 engaged gear", "fmt": {"len": 8, "map": {
-          "0":  { "description": "DISENGAGED", "value": "DISENGAGED" },
-          "2":  { "description": "FIRST",      "value": "FIRST" },
-          "12": { "description": "REVERSE",    "value": "REVERSE" }
+    {"id": "GOLF_GEAR", "path": "Transmission", "name": "Current gear", "suggestedMetric": "gear", "fmt": {"len": 8, "map": {
+          "0":  { "description": "No gear engaged", "value": "NEUTRAL" },
+          "2":  { "description": "First gear",      "value": "1" },
+          "3":  { "description": "Second gear",     "value": "2" },
+          "4":  { "description": "Third gear",      "value": "3" },
+          "5":  { "description": "Fourth gear",     "value": "4" },
+          "6":  { "description": "Fifth gear",      "value": "5" },
+          "7":  { "description": "Sixth gear",      "value": "6" },
+          "8":  { "description": "Seventh gear",    "value": "7" },
+          "9":  { "description": "Eighth gear",     "value": "8" },
+          "12": { "description": "Reverse",         "value": "REVERSE" }
         }}
     }
   ]}
