@@ -131,7 +131,7 @@
   "signals": [
     {"id": "GOLF_DASH_OIL_THERMAL_WEAR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Oil thermal wear"}
   ]},
-{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "224D"}, "freq": 5, "filter": { "from": 2012, "to": 2020 },
+{ "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "224D"}, "freq": 5, "filter": { "from": 2012, "to": 2020 }, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "GOLF_DASH_LIGHT_RAW", "path": "Lights", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Light sensor code, instrument cluster"}
   ]},
@@ -143,7 +143,7 @@
   "signals": [
     {"id": "GOLF_DASH_AVG_FUEL_CONS", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Average fuel consumption"}
   ]},
-{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22D1"}, "freq": 0.25, "filter": { "from": 2012, "to": 2020 },
+{ "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "22D1"}, "freq": 0.25, "filter": { "from": 2012, "to": 2020 }, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "GOLF_DASH_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Engine speed, instrument cluster", "suggestedMetric": "engineSpeed"}
   ]},
