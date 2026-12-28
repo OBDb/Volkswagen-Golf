@@ -1,0 +1,20 @@
+command_id: 7E0.018B
+test_cases:
+- expected_values:
+    NOX_ADS_DESULF: 0
+    NOX_ADS_DESULF_SUP: 0
+    NOX_ADS_REGEN: 0
+    NOX_ADS_REGEN_SUP: 0
+    PF_REGEN_AVGD: 0
+    PF_REGEN_AVGD_SUP: 1
+    PF_REGEN_AVGT: 0
+    PF_REGEN_AVGT_SUP: 0
+    PF_REGEN_PCT: 0
+    PF_REGEN_PCT_SUP: 1
+    PF_REGEN_STAT: 0
+    PF_REGEN_STAT_SUP: 1
+    PF_REGEN_TYPE: Passive
+    PF_REGEN_TYPE_SUP: 0
+  response: |-
+    7E81009418B51000000
+    7E821000000AAAAAAAA

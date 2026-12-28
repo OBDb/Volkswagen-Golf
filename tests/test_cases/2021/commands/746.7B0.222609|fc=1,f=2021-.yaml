@@ -13,5 +13,8 @@ test_cases:
     GOLF_AAT: 3
   response: 7B0046226096A
 - expected_values:
+    GOLF_AAT: 10
+  response: 7B00462260978
+- expected_values:
     GOLF_AAT: 20
   response: 7B0046226098C
