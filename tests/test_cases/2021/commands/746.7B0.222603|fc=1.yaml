@@ -4,6 +4,9 @@ test_cases:
     GOLF_CLIMATE_A_C_COMP_SPD: 0
   response: 7B00462260300
 - expected_values:
+    GOLF_CLIMATE_A_C_COMP_SPD: 2800
+  response: 7B0046226031C
+- expected_values:
     GOLF_CLIMATE_A_C_COMP_SPD: 3200
   response: 7B00462260320
 - expected_values:

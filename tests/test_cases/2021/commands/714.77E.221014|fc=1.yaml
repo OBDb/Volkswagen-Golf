@@ -19,5 +19,8 @@ test_cases:
     GOLF_DASH_AMBIENT_AIR_T: 2.5
   response: '77E0462101469'
 - expected_values:
+    GOLF_DASH_AMBIENT_AIR_T: 10
+  response: '77E0462101478'
+- expected_values:
     GOLF_DASH_AMBIENT_AIR_T: 20
   response: 77E046210148C
