@@ -1,0 +1,8 @@
+command_id: 714.77E.22224D|fc=1,f=2012-2020
+test_cases:
+- expected_values:
+    GOLF_DASH_LIGHT_RAW: 68
+  response: 77E0462224D44
+- expected_values:
+    GOLF_DASH_LIGHT_RAW: 149
+  response: 77E0462224D95
