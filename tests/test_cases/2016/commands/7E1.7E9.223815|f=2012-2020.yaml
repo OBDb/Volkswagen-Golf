@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.223815|f=2012-2020
+test_cases:
+- expected_values:
+    GOLF_GEAR_MODE: PARK
+  response: '7E90462381500'
+- expected_values:
+    GOLF_GEAR_MODE: REVERSE
+  response: '7E90462381501'
+- expected_values:
+    GOLF_GEAR_MODE: DRIVE
+  response: '7E90462381503'

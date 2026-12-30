@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.223816|f=2012-2020
+test_cases:
+- expected_values:
+    GOLF_GEAR: NEUTRAL
+  response: '7E90462381600'
+- expected_values:
+    GOLF_GEAR: '2'
+  response: '7E90462381603'
+- expected_values:
+    GOLF_GEAR: REVERSE
+  response: 7E9046238160C
